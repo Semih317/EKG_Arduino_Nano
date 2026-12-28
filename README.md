@@ -1,5 +1,7 @@
 **[TR](#tr) | [ENG](#eng)**
 
+> ⚠️ **Güvenlik Uyarısı:** Bu proje yalnızca eğitim amaçlıdır; tıbbi cihaz değildir ve teşhis için kullanılamaz. Devrede elektriksel izolasyon ve elektrot koruma dirençleri yoktur. Elektrotlar vücuda bağlıyken bilgisayar şarja veya şebekeye bağlı **olmamalı**, bilgisayara prize takılı hiçbir cihaz (monitör, yazıcı, harici disk vb.) **bağlanmamalıdır**; yalnızca pille çalışan bir dizüstü bilgisayar kullanın. Devreyi şebekeden beslemeyin. Kalp pili veya başka bir implantı olanlar ve kalp rahatsızlığı bulunanlar denememelidir.
+
 <a id="tr"></a>
 
 # Arduino Nano ile EKG Devresi ve Dijital Filtreler
@@ -135,6 +137,8 @@ Kodun tamamı: [ekg_signal_detect_code/ekg_signal_detect_code.ino](ekg_signal_de
 <a id="eng"></a>
 
 # ECG Circuit and Digital Filters with Arduino Nano
+
+> ⚠️ **Safety Warning:** This project is for educational purposes only; it is not a medical device and must not be used for diagnosis. The circuit has no electrical isolation or electrode protection resistors. While electrodes are attached to the body, the computer must **not** be connected to a charger or mains power, and **no** mains-powered device (monitor, printer, external drive, etc.) may be connected to it; use only a laptop running on battery. Never power the circuit from the mains. Do not try this if you have a pacemaker, another implant or a heart condition.
 
 💻 [Arduino code](ekg_signal_detect_code/ekg_signal_detect_code.ino)
 
