@@ -4,7 +4,7 @@
 
 # Arduino Nano ile EKG Devresi ve Dijital Filtreler
 
-💻 [Arduino kodu](kod/ekg_filtre/ekg_filtre.ino)
+💻 [Arduino kodu](ekg_signal_detect_code/ekg_signal_detect_code.ino)
 
 Bu çalışmada, düşük genlikli EKG sinyalinin algılanması, koşullandırılması ve sayısal ortama aktarılması için bir ölçüm sistemi gerçekleştirilmiştir. Sinyal, vücuda yerleştirilen üç elektrot aracılığıyla alınmış; TL084 işlemsel yükselteçleriyle kurulan enstrümantasyon yükseltecinde güçlendirilmiştir. Yükseltilen sinyal, şebeke parazitini bastırmak amacıyla 50 Hz (Hertz) çentik filtreden ve yüksek frekanslı gürültüyü azaltmak amacıyla alçak geçiren filtreden geçirilmiştir. TL072 ile kurulan katta sinyal yeniden yükseltilmiş ve negatif değerlerin okunabilmesi için 2,5 V seviyesine ötelenmiştir. Analog devreler ±9 V pil kaynağından beslenmiş, koşullandırılan sinyal Arduino Nano'nun A7 girişine uygulanarak sayısallaştırılmıştır. Elde edilen verilere medyan, hareketli ortalama ve üstel hareketli ortalama filtreleri uygulanmıştır. Sistemin devre şeması Şekil 1'de verilmiştir.
 
@@ -128,7 +128,7 @@ Tasarlanan devre ile elde edilen ham sinyal Şekil 4'te verilmiştir. Düzenli a
 
 ## EK-1. Arduino Kodu
 
-Kodun tamamı: [kod/ekg_filtre/ekg_filtre.ino](kod/ekg_filtre/ekg_filtre.ino)
+Kodun tamamı: [ekg_signal_detect_code/ekg_signal_detect_code.ino](ekg_signal_detect_code/ekg_signal_detect_code.ino)
 
 ---
 
@@ -136,7 +136,7 @@ Kodun tamamı: [kod/ekg_filtre/ekg_filtre.ino](kod/ekg_filtre/ekg_filtre.ino)
 
 # ECG Circuit and Digital Filters with Arduino Nano
 
-💻 [Arduino code](kod/ekg_filtre/ekg_filtre.ino)
+💻 [Arduino code](ekg_signal_detect_code/ekg_signal_detect_code.ino)
 
 In this study, a measurement system was built to detect a low-amplitude ECG signal, condition it and transfer it to the digital domain. The signal was picked up by three electrodes placed on the body and amplified by an instrumentation amplifier built with TL084 operational amplifiers. The amplified signal was passed through a 50 Hz (Hertz) notch filter to suppress power line interference and through a low-pass filter to reduce high-frequency noise. It was then amplified again in a TL072 stage and shifted to a 2.5 V level so that negative values could be read. The analog circuits were powered by a ±9 V battery supply, and the conditioned signal was applied to the A7 input of the Arduino Nano and digitized. Median, moving average and exponential moving average filters were applied to the acquired data. The circuit schematic is given in Figure 1.
 
@@ -260,4 +260,4 @@ BrunoV18, "DIY ECG + Arduino + LabView," Instructables, July 17, 2016. \[Online\
 
 ## APPENDIX 1. Arduino Code
 
-Full code: [kod/ekg_filtre/ekg_filtre.ino](kod/ekg_filtre/ekg_filtre.ino)
+Full code: [ekg_signal_detect_code/ekg_signal_detect_code.ino](ekg_signal_detect_code/ekg_signal_detect_code.ino)
