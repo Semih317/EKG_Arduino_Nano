@@ -26,6 +26,8 @@ void loop() {
   x2 = x1;
   x1 = x;
 
-  Serial.print("Ham:");     Serial.print(x);
-  Serial.print(",Filtre:"); Serial.println(ema - 20);
+  Serial.print("Ham:");       Serial.print(x);
+  Serial.print(",Medyan:");   Serial.print(med - 20);
+  Serial.print(",Ortalama:"); Serial.print(ort - 40);
+  Serial.print(",EMA:");      Serial.println(ema - 60);
 }
