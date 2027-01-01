@@ -1,6 +1,6 @@
 **[TR](#tr) | [ENG](#eng)**
 
-> ⚠️ **Güvenlik Uyarısı:** Bu proje yalnızca eğitim amaçlıdır; tıbbi cihaz değildir ve teşhis için kullanılamaz. Devrede elektriksel izolasyon ve elektrot koruma dirençleri yoktur. Elektrotlar vücuda bağlıyken bilgisayar şarja veya şebekeye bağlı **olmamalı**, bilgisayara prize takılı hiçbir cihaz (monitör, yazıcı, harici disk, Ethernet kablosuyla modem vb.) **bağlanmamalıdır**; yalnızca pille çalışan bir dizüstü bilgisayar kullanın. Devreyi şebekeden beslemeyin. Kalp pili veya başka bir implantı olanlar ve kalp rahatsızlığı bulunanlar denememelidir.
+> ⚠️ **Güvenlik Uyarısı:** Bu proje yalnızca eğitim amaçlıdır; tıbbi cihaz değildir ve teşhis için kullanılamaz. Devrede elektriksel izolasyon ve elektrot koruma dirençleri yoktur. Elektrotlar vücuda bağlıyken bilgisayar şarja veya prize (şebeke elektriğine) bağlı **olmamalı**, bilgisayara prize takılı hiçbir cihaz (monitör, yazıcı, harici disk, Ethernet kablosuyla modem vb.) **bağlanmamalıdır**; yalnızca pille çalışan bir dizüstü bilgisayar kullanın. Devreyi şebekeden beslemeyin. Kalp pili veya başka bir implantı olanlar ve kalp rahatsızlığı bulunanlar denememelidir.
 
 <a id="tr"></a>
 
